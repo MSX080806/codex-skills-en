@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parametric Parts with Sculta"
+  short_description: "Check part sizes and export a complete parametric scene"
+  default_prompt: "Use $sculta-local-en to model the supplied part, verify dimensions and export the full scene with a preview."

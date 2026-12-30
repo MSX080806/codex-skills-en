@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+*.log
+*.check.json
+*.blend[0-9]*
+.DS_Store
+Thumbs.db

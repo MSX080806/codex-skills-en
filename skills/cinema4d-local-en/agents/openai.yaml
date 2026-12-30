@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinema 4D Scene Builder"
+  short_description: "Prepare a Cinema 4D scene script and verify native output"
+  default_prompt: "Use $cinema4d-local-en to prepare an editable Cinema 4D scene, preserving the source and reporting which outputs were verified."

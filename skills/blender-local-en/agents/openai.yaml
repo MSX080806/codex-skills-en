@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Modeling and Rendering"
+  short_description: "Build, reopen and render an editable Blender project"
+  default_prompt: "Use $blender-local-en to create a scene from the reference, save a new .blend and verify the preview."

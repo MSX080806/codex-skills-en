@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layered Photoshop Editing"
+  short_description: "Edit a copy and verify its layers and PNG preview"
+  default_prompt: "Use $photoshop-local-en to preserve the source, build a layered PSD and inspect the preview."

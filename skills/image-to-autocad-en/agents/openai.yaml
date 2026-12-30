@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sketch to AutoCAD"
+  short_description: "Calibrate a sketch and verify editable DXF or DWG files"
+  default_prompt: "Use $image-to-autocad-en to redraw the attached sketch, distinguish measured and estimated dimensions, and verify the output."
